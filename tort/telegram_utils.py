@@ -1,10 +1,10 @@
 import requests
 
 # BotFather'dan olingan tokenni shu yerga qo'ying
-TELEGRAM_BOT_TOKEN = "8616701435:AAFCGZ4ev4avjI_CC8SYj7T95QMeRzAy8bo"
+TELEGRAM_BOT_TOKEN = ""
 
 # @userinfobot orqali o'z Telegram chat_id'ingizni bilib oling
-TELEGRAM_ADMIN_CHAT_ID = "6413123740"
+TELEGRAM_ADMIN_CHAT_ID = ""
 
 
 def notify_admin(text: str):
