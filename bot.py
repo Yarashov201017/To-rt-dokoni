@@ -2,7 +2,7 @@ import os
 import django
 
 # ==== SOZLAMALAR ====
-BOT_TOKEN = "8616701435:AAFCGZ4ev4avjI_CC8SYj7T95QMeRzAy8bo"
+BOT_TOKEN = ""
 
 # Loyihangizning asosiy papkasi nomini shu yerga yozing
 # (manage.py yonidagi, settings.py joylashgan papka nomi)
